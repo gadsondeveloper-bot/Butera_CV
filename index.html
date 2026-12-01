@@ -19,8 +19,8 @@
 
   body {
     font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
-    font-size: 10pt;
-    line-height: 1.5;
+    font-size: 9pt;
+    line-height: 1.4;
     color: var(--text-main);
     background: #e8ecf0;
     -webkit-print-color-adjust: exact;
@@ -31,14 +31,14 @@
   .toolbar {
     position: sticky; top: 0; z-index: 50;
     display: flex; justify-content: center; gap: 10px;
-    padding: 14px 16px;
+    padding: 12px 16px;
     background: rgba(232,236,240,.92);
     backdrop-filter: blur(6px);
     border-bottom: 1px solid #d3dbe2;
   }
   .btn {
-    font: 600 10.5pt/1 "Segoe UI", Arial, sans-serif;
-    padding: 11px 20px;
+    font: 600 10pt/1 "Segoe UI", Arial, sans-serif;
+    padding: 10px 18px;
     border-radius: 6px;
     border: 1px solid #c3ced8;
     background: #fff;
@@ -54,12 +54,13 @@
   /* Page Layout */
   .page {
     width: 210mm;
-    min-height: 297mm;
+    height: 297mm;
     margin: 20px auto;
     background: #fff;
     box-shadow: 0 10px 34px rgba(16,42,67,.18);
     display: grid;
-    grid-template-columns: 75mm 1fr;
+    grid-template-columns: 68mm 1fr;
+    overflow: hidden;
   }
   body.exporting .page { margin: 0; box-shadow: none; }
 
@@ -67,40 +68,38 @@
   .sidebar {
     background: var(--sidebar-bg);
     color: var(--sidebar-text);
-    padding: 30px 22px;
+    padding: 24px 16px;
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 16px;
   }
 
-  .photo-container { text-align: center; }
+  .photo-container { text-align: center; margin-bottom: 4px; }
   .photo-container img {
-    width: 140px;
-    height: 140px;
+    width: 110px;
+    height: 110px;
     border-radius: 50%;
     object-fit: cover;
-    border: 4px solid #fff;
+    border: 3px solid #fff;
     box-shadow: 0 4px 12px rgba(0,0,0,0.2);
   }
 
   .sidebar-section h3 {
-    margin: 0 0 10px;
-    font-size: 10.5pt;
+    margin: 0 0 6px;
+    font-size: 9.5pt;
     font-weight: 700;
-    letter-spacing: 1.5px;
+    letter-spacing: 1px;
     text-transform: uppercase;
     color: #fff;
     border-bottom: 1px solid rgba(255,255,255,0.2);
-    padding-bottom: 4px;
-    display: flex;
-    align-items: center;
-    gap: 6px;
+    padding-bottom: 3px;
   }
 
   .sidebar-section p, .sidebar-section li {
-    font-size: 9pt;
-    margin-bottom: 6px;
+    font-size: 8pt;
+    margin-bottom: 4px;
     color: var(--sidebar-text);
+    line-height: 1.3;
   }
 
   .sidebar-section ul {
@@ -111,23 +110,23 @@
   .sidebar-section ul li::before {
     content: "•";
     color: #fff;
-    margin-right: 6px;
+    margin-right: 4px;
   }
 
-  .contact-item { margin-bottom: 8px; word-break: break-all; }
-  .contact-item strong { display: block; font-size: 8.5pt; text-transform: uppercase; color: #a0aec0; }
+  .contact-item { margin-bottom: 6px; word-break: break-all; }
+  .contact-item strong { display: block; font-size: 7.5pt; text-transform: uppercase; color: #a0aec0; margin-bottom: 1px; }
 
   /* Right Content */
   .main-content {
-    padding: 40px 35px;
+    padding: 24px 20px;
     display: flex;
     flex-direction: column;
-    gap: 22px;
+    gap: 12px;
   }
 
   .header h1 {
-    margin: 0 0 4px;
-    font-size: 26pt;
+    margin: 0 0 2px;
+    font-size: 21pt;
     font-weight: 800;
     line-height: 1.1;
     text-transform: uppercase;
@@ -137,91 +136,92 @@
 
   .header h2 {
     margin: 0;
-    font-size: 12pt;
+    font-size: 10.5pt;
     font-weight: 600;
     color: var(--text-muted);
     letter-spacing: 0.5px;
   }
 
   .section-title {
-    font-size: 11pt;
+    font-size: 10pt;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 1.2px;
+    letter-spacing: 1px;
     color: var(--accent);
-    margin: 0 0 10px;
+    margin: 0 0 6px;
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
   }
   .section-title::before {
     content: "";
     display: inline-block;
-    width: 14px;
-    height: 14px;
+    width: 12px;
+    height: 12px;
     background: var(--accent);
     border-radius: 50%;
   }
 
-  .summary { font-size: 9.5pt; text-align: justify; color: #444; }
+  .summary { font-size: 8.5pt; text-align: justify; color: #444; line-height: 1.35; margin: 0; }
 
-  .entry { margin-bottom: 14px; }
+  .entry { margin-bottom: 8px; }
   .entry:last-child { margin-bottom: 0; }
 
   .entry-head {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
-    gap: 10px;
-    margin-bottom: 2px;
+    gap: 8px;
+    margin-bottom: 1px;
   }
 
   .entry-head h4 {
     margin: 0;
-    font-size: 10.5pt;
+    font-size: 9.5pt;
     font-weight: 700;
     color: var(--text-main);
   }
 
   .dates {
-    font-size: 8.5pt;
+    font-size: 7.5pt;
     font-weight: 600;
     color: var(--text-muted);
     white-space: nowrap;
   }
 
   .org {
-    margin: 0 0 4px;
-    font-size: 9.5pt;
+    margin: 0 0 2px;
+    font-size: 8.5pt;
     font-weight: 600;
     color: var(--accent);
   }
 
   .entry ul {
-    margin: 4px 0 0;
-    padding-left: 16px;
-    font-size: 9.5pt;
-  }
-  .entry ul li { margin-bottom: 3px; }
-
-  .references { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .ref {
-    background: #f8fafc;
-    padding: 10px;
-    border-left: 3px solid var(--accent);
-    border-radius: 2px;
+    margin: 2px 0 0;
+    padding-left: 12px;
     font-size: 8.5pt;
   }
-  .ref strong { display: block; font-size: 9.5pt; color: var(--text-main); margin-bottom: 2px; }
+  .entry ul li { margin-bottom: 1.5px; }
+
+  .references { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .ref {
+    background: #f8fafc;
+    padding: 6px 8px;
+    border-left: 3px solid var(--accent);
+    border-radius: 2px;
+    font-size: 7.5pt;
+    line-height: 1.3;
+  }
+  .ref strong { display: block; font-size: 8.5pt; color: var(--text-main); margin-bottom: 1px; }
   .ref span { display: block; color: #555; }
-  .ref em { font-style: normal; color: var(--text-muted); font-size: 8pt; }
+  .ref em { font-style: normal; color: var(--text-muted); font-size: 7.5pt; }
 
   /* Print */
   @page { size: A4; margin: 0; }
   @media print {
     body { background: #fff; }
     .no-print { display: none !important; }
-    .page { width: 100%; min-height: 100vh; margin: 0; box-shadow: none; }
+    .page { width: 100%; height: 100vh; margin: 0; box-shadow: none; }
   }
 </style>
 </head>
@@ -263,15 +263,15 @@
 
       <div class="sidebar-section">
         <h3>EDUCATION</h3>
-        <div style="margin-bottom: 10px;">
+        <div style="margin-bottom: 8px;">
           <p style="font-weight:700; color:#fff; margin:0;">Bachelor's Degree</p>
           <p style="margin:0;">Land Administration & Management</p>
-          <p style="margin:0; font-size:8pt; color:#a0aec0;">INES-Ruhengeri | 2021 - 2024</p>
+          <p style="margin:0; font-size:7.5pt; color:#a0aec0;">INES-Ruhengeri | 2021 - 2024</p>
         </div>
         <div>
           <p style="font-weight:700; color:#fff; margin:0;">Advanced Diploma</p>
           <p style="margin:0;">Construction</p>
-          <p style="margin:0; font-size:8pt; color:#a0aec0;">IPRC Kigali | 2015 - 2017</p>
+          <p style="margin:0; font-size:7.5pt; color:#a0aec0;">IPRC Kigali | 2015 - 2017</p>
         </div>
       </div>
 
@@ -370,7 +370,7 @@
 
       <div>
         <h3 class="section-title">CERTIFICATIONS</h3>
-        <div class="grid-2" style="display:grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 8px;">
           <div class="entry">
             <div class="entry-head">
               <h4>Work Readiness Programme</h4>
@@ -435,7 +435,7 @@
           scrollY: 0
         },
         jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait', compress: true },
-        pagebreak: { mode: ['css', 'legacy'], avoid: ['.entry', '.ref', 'li'] }
+        pagebreak: { mode: ['avoid-all', 'css', 'legacy'] }
       };
 
       html2pdf().set(options).from(el).save().then(function(){
