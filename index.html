@@ -6,12 +6,11 @@
 <title>Butera UWIHOREYE — Curriculum Vitae</title>
 <style>
   :root {
-    --sidebar-bg: #1b2a47; /* Professional Navy */
-    --sidebar-text: #e2e8f0;
-    --text-main: #2d3748;
-    --text-muted: #718096;
-    --accent: #1b2a47;
-    --accent-light: #2b6cb0;
+    --sidebar-bg: #18263d; /* Dark navy matching the PDF */
+    --sidebar-text: #f0f4f8;
+    --text-main: #1a202c;
+    --text-muted: #4a5568;
+    --accent: #1a365d;
   }
 
   *, *::before, *::after { box-sizing: border-box; }
@@ -20,9 +19,9 @@
   body {
     font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
     font-size: 10pt;
-    line-height: 1.4;
+    line-height: 1.35;
     color: var(--text-main);
-    background: #e2e8f0;
+    background: #cbd5e0;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
@@ -32,35 +31,35 @@
     position: sticky; top: 0; z-index: 50;
     display: flex; justify-content: center; gap: 12px;
     padding: 14px 16px;
-    background: rgba(226, 232, 240, 0.95);
+    background: rgba(203, 213, 224, 0.95);
     backdrop-filter: blur(8px);
-    border-bottom: 1px solid #cbd5e0;
+    border-bottom: 1px solid #a0aec0;
   }
   .btn {
     font: 600 10.5pt/1 "Segoe UI", Arial, sans-serif;
     padding: 12px 24px;
-    border-radius: 8px;
+    border-radius: 6px;
     border: none;
     background: #fff;
-    color: var(--accent);
+    color: var(--sidebar-bg);
     cursor: pointer;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
     transition: all 0.2s ease;
   }
   .btn:hover { transform: translateY(-2px); box-shadow: 0 4px 10px rgba(0,0,0,0.15); }
-  .btn.primary { background: var(--accent); color: #fff; }
-  .btn.primary:hover { background: #111c30; }
+  .btn.primary { background: var(--sidebar-bg); color: #fff; }
+  .btn.primary:hover { background: #0f1a2b; }
   .btn[disabled] { opacity: 0.6; cursor: wait; transform: none; }
 
-  /* Page Layout - Strictly A4 */
+  /* Page Layout - Strictly A4 Single Page */
   .page {
     width: 210mm;
-    height: 296mm; /* 296mm instead of 297mm prevents the blank page bug */
-    margin: 24px auto;
+    height: 296mm; /* 296mm prevents overflow to the next page */
+    margin: 20px auto;
     background: #fff;
-    box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
     display: grid;
-    grid-template-columns: 68mm 1fr;
+    grid-template-columns: 70mm 1fr;
     overflow: hidden; 
   }
   body.exporting .page { margin: 0; box-shadow: none; }
@@ -69,20 +68,20 @@
   .sidebar {
     background: var(--sidebar-bg);
     color: var(--sidebar-text);
-    padding: 26px 20px;
+    padding: 30px 24px;
     display: flex;
     flex-direction: column;
-    gap: 18px;
+    gap: 20px;
   }
 
-  .photo-container { text-align: center; margin-bottom: 4px; }
+  .photo-container { text-align: center; margin-bottom: 5px; }
   .photo-container img {
-    width: 120px;
-    height: 120px;
+    width: 135px;
+    height: 135px;
     border-radius: 50%;
     object-fit: cover;
     border: 4px solid #fff;
-    box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
     display: inline-block;
   }
 
@@ -90,18 +89,18 @@
     margin: 0 0 8px;
     font-size: 10pt;
     font-weight: 700;
-    letter-spacing: 1.2px;
+    letter-spacing: 1.5px;
     text-transform: uppercase;
     color: #fff;
-    border-bottom: 2px solid rgba(255,255,255,0.15);
+    border-bottom: 1px solid rgba(255,255,255,0.2);
     padding-bottom: 4px;
   }
 
   .sidebar-section p, .sidebar-section li {
     font-size: 8.5pt;
-    margin-bottom: 5px;
+    margin-bottom: 4px;
     color: var(--sidebar-text);
-    line-height: 1.35;
+    line-height: 1.3;
   }
 
   .sidebar-section ul {
@@ -111,30 +110,27 @@
   }
   .sidebar-section ul li::before {
     content: "•";
-    color: var(--accent-light);
-    font-weight: bold;
+    color: #fff;
     margin-right: 6px;
-    font-size: 12pt;
-    line-height: 1;
-    vertical-align: middle;
+    font-weight: bold;
   }
 
-  .contact-item { margin-bottom: 8px; word-break: break-word; }
-  .contact-item strong { display: block; font-size: 7.5pt; text-transform: uppercase; color: #a0aec0; margin-bottom: 2px; letter-spacing: 0.5px; }
+  .contact-item { margin-bottom: 10px; word-break: break-word; }
+  .contact-item strong { display: block; font-size: 8pt; text-transform: uppercase; color: #a0aec0; margin-bottom: 2px; letter-spacing: 0.5px; }
 
   /* Right Main Content */
   .main-content {
-    padding: 28px 24px;
+    padding: 30px 30px 20px 30px;
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 16px;
   }
 
   .header h1 {
     margin: 0 0 4px;
     font-size: 24pt;
     font-weight: 800;
-    line-height: 1.1;
+    line-height: 1.05;
     text-transform: uppercase;
     letter-spacing: 1px;
     color: var(--text-main);
@@ -142,11 +138,10 @@
 
   .header h2 {
     margin: 0;
-    font-size: 11.5pt;
+    font-size: 11pt;
     font-weight: 600;
-    color: var(--accent-light);
+    color: #2b6cb0; /* Matches the blue text in the PDF */
     letter-spacing: 0.5px;
-    text-transform: uppercase;
   }
 
   .section-title {
@@ -154,23 +149,21 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1.2px;
-    color: var(--accent);
+    color: var(--text-main);
     margin: 0 0 8px;
     display: flex;
     align-items: center;
-    gap: 8px;
-    border-bottom: 1px solid #e2e8f0;
-    padding-bottom: 4px;
+    gap: 6px;
   }
   .section-title::before {
-    content: "■";
-    font-size: 8pt;
-    color: var(--accent-light);
+    content: "●";
+    font-size: 10pt;
+    color: #2b6cb0;
   }
 
-  .summary { font-size: 9.5pt; text-align: justify; color: #4a5568; line-height: 1.45; margin: 0; }
+  .summary { font-size: 9.5pt; text-align: justify; color: #4a5568; line-height: 1.4; margin: 0; }
 
-  .entry { margin-bottom: 10px; page-break-inside: avoid; }
+  .entry { margin-bottom: 8px; page-break-inside: avoid; }
   .entry:last-child { margin-bottom: 0; }
 
   .entry-head {
@@ -178,7 +171,7 @@
     justify-content: space-between;
     align-items: baseline;
     gap: 10px;
-    margin-bottom: 2px;
+    margin-bottom: 1px;
   }
 
   .entry-head h4 {
@@ -197,41 +190,48 @@
 
   .org {
     margin: 0 0 4px;
-    font-size: 9.5pt;
-    font-weight: 600;
-    color: var(--accent-light);
+    font-size: 10pt;
+    font-weight: 500;
+    color: var(--text-muted);
   }
 
   .entry ul {
     margin: 3px 0 0;
     padding-left: 16px;
-    font-size: 9pt;
+    font-size: 9.5pt;
     color: #4a5568;
   }
   .entry ul li { margin-bottom: 2px; }
 
-  /* Certifications Grid */
-  .cert-grid {
+  /* Certifications & References Grid */
+  .grid-2 {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 10px 16px;
+    gap: 12px 20px;
   }
-  .cert-grid .entry { margin-bottom: 0; }
-  .cert-grid .entry-head h4 { font-size: 9.5pt; }
-  .cert-grid .org { font-size: 8.5pt; margin-bottom: 0; }
+  .grid-2 .entry { margin-bottom: 0; }
+  .grid-2 .entry-head h4 { font-size: 10pt; }
+  .grid-2 .org { font-size: 9pt; margin-bottom: 0; }
 
   .references { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
   .ref {
-    background: #f7fafc;
-    padding: 8px 10px;
-    border-left: 3px solid var(--accent-light);
-    border-radius: 4px;
-    font-size: 8.5pt;
-    line-height: 1.4;
+    font-size: 9pt;
+    line-height: 1.3;
   }
-  .ref strong { display: block; font-size: 9.5pt; color: var(--text-main); margin-bottom: 2px; }
+  .ref strong { display: block; font-size: 10pt; color: var(--text-main); margin-bottom: 2px; }
   .ref span { display: block; color: #4a5568; }
-  .ref em { font-style: normal; color: var(--text-muted); font-size: 8pt; }
+  .ref em { font-style: normal; color: var(--text-muted); }
+
+  .footer-text {
+    margin-top: auto;
+    text-align: right;
+    font-size: 8pt;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 10px;
+  }
 
   /* Print */
   @page { size: A4; margin: 0; }
@@ -280,34 +280,34 @@
 
       <div class="sidebar-section">
         <h3>EDUCATION</h3>
-        <div style="margin-bottom: 10px;">
-          <p style="font-weight:700; color:#fff; margin:0; font-size: 9pt;">Bachelor's Degree</p>
+        <div style="margin-bottom: 12px;">
+          <p style="font-weight:700; color:#fff; margin:0; font-size:9.5pt;">Bachelor's Degree</p>
           <p style="margin:0;">Land Administration & Management</p>
-          <p style="margin:0; font-size:7.5pt; color:#a0aec0;">INES-Ruhengeri | 2021 - 2024</p>
+          <p style="margin:0; font-size:8pt; color:#a0aec0;">INES-Ruhengeri | 2021 – 2024</p>
         </div>
         <div>
-          <p style="font-weight:700; color:#fff; margin:0; font-size: 9pt;">Advanced Diploma</p>
+          <p style="font-weight:700; color:#fff; margin:0; font-size:9.5pt;">Advanced Diploma</p>
           <p style="margin:0;">Construction</p>
-          <p style="margin:0; font-size:7.5pt; color:#a0aec0;">IPRC Kigali | 2015 - 2017</p>
+          <p style="margin:0; font-size:8pt; color:#a0aec0;">IPRC Kigali | 2015 – 2017</p>
         </div>
       </div>
 
       <div class="sidebar-section">
-        <h3>SKILLS</h3>
+        <h3>CORE SKILLS</h3>
         <ul>
           <li>Land Administration Information System (LAIS)</li>
-          <li>GIS Software & Spatial Data Processing</li>
+          <li>GIS Software & Spatial Data</li>
           <li>Parcel Subdivision, Merge & Boundary Correction</li>
           <li>Land Records Management & Digitisation</li>
           <li>Data Entry, Verification & Quality Control</li>
           <li>Construction Site Supervision</li>
-          <li>Microsoft Office & Email</li>
+          <li>Microsoft Office (Word, Excel) & Email</li>
           <li>Leadership & Team Coordination</li>
         </ul>
       </div>
 
       <div class="sidebar-section">
-        <h3>LANGUAGE</h3>
+        <h3>LANGUAGES</h3>
         <ul>
           <li>Kinyarwanda (Mother Tongue)</li>
           <li>English (Fluent)</li>
@@ -333,20 +333,7 @@
       </div>
 
       <div>
-        <h3 class="section-title">EXPERIENCE</h3>
-
-        <article class="entry">
-          <div class="entry-head">
-            <h4>Land Data Processing Intern</h4>
-            <span class="dates">Jun 2024 – Aug 2024</span>
-          </div>
-          <p class="org">National Land Authority (NLA)</p>
-          <ul>
-            <li>Processed spatial land transactions using the Land Administration Information System (LAIS), ensuring accuracy and completeness.</li>
-            <li>Assisted in verifying land records against supporting documents and escalating discrepancies.</li>
-            <li>Organised and digitised land files to improve record traceability and retrieval speed.</li>
-          </ul>
-        </article>
+        <h3 class="section-title">PROFESSIONAL EXPERIENCE</h3>
 
         <article class="entry">
           <div class="entry-head">
@@ -366,6 +353,19 @@
 
         <article class="entry">
           <div class="entry-head">
+            <h4>Land Data Processing Intern</h4>
+            <span class="dates">Jun 2024 – Aug 2024</span>
+          </div>
+          <p class="org">National Land Authority (NLA)</p>
+          <ul>
+            <li>Processed spatial land transactions using the Land Administration Information System (LAIS), ensuring accuracy and completeness.</li>
+            <li>Assisted in verifying land records against supporting documents and escalating discrepancies.</li>
+            <li>Organised and digitised land files to improve record traceability and retrieval speed.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
             <h4>Chief of Construction Site</h4>
             <span class="dates">Field Experience</span>
           </div>
@@ -377,10 +377,9 @@
         </article>
       </div>
 
-      <!-- ALL CERTIFICATIONS ADDED HERE -->
       <div>
         <h3 class="section-title">CERTIFICATIONS & TRAINING</h3>
-        <div class="cert-grid">
+        <div class="grid-2">
           
           <div class="entry">
             <div class="entry-head"><h4>Work Readiness Programme</h4></div>
@@ -389,7 +388,7 @@
 
           <div class="entry">
             <div class="entry-head"><h4>Certificate of Competence</h4></div>
-            <p class="org">IPRC Kigali | 2016 - 2019</p>
+            <p class="org">IPRC Kigali | 2016 – 2019</p>
           </div>
 
           <div class="entry">
@@ -399,7 +398,7 @@
 
           <div class="entry">
             <div class="entry-head"><h4>TONE Engineering Corp.</h4></div>
-            <p class="org">JICAS Project | 2016 - 2017</p>
+            <p class="org">JICAS Project | 2016 – 2017</p>
           </div>
 
           <div class="entry">
@@ -428,6 +427,10 @@
         </div>
       </div>
 
+      <div class="footer-text">
+        BUTERA UWIHOREYE | CURRICULUM VITAE
+      </div>
+
     </section>
   </main>
 
@@ -449,19 +452,19 @@
 
       var options = {
         margin: 0,
-        filename: 'Butera_UWIHOREYE_CV_NLA.pdf',
+        filename: 'Butera_UWIHOREYE_CV.pdf',
         image: { type: 'jpeg', quality: 1.0 },
         html2canvas: {
-          scale: 3, // High resolution
+          scale: 2, 
           useCORS: true,
           backgroundColor: '#ffffff',
           scrollX: 0,
           scrollY: 0,
-          windowWidth: 794, // Standard A4 pixel width at 96 DPI
-          windowHeight: 1123 // Standard A4 pixel height at 96 DPI
+          windowWidth: 794, 
+          windowHeight: 1123 
         },
         jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait', compress: true },
-        pagebreak: { mode: ['css', 'legacy'] } // Removed 'avoid-all' to fix blank page issue
+        pagebreak: { mode: ['css', 'legacy'] } // Prevents blank pages
       };
 
       html2pdf().set(options).from(el).save().then(function(){
