@@ -3,200 +3,225 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Butera UWHOREYE — Curriculum Vitae</title>
+<title>Butera UWIHOREYE — Curriculum Vitae</title>
 <style>
-  :root{
-    --navy:#123a5e;
-    --navy-dark:#0d2b46;
-    --accent:#1a7f8e;
-    --text:#22303c;
-    --muted:#5c6b78;
-    --line:#d8e0e7;
+  :root {
+    --sidebar-bg: #1b2a47;
+    --sidebar-text: #e2e8f0;
+    --text-main: #333333;
+    --text-muted: #666666;
+    --accent: #1b2a47;
+    --line: #e2e8f0;
   }
 
-  *,*::before,*::after{ box-sizing:border-box; }
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
 
-  html,body{ margin:0; padding:0; }
-
-  body{
-    font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif;
-    font-size:10.5pt;
-    line-height:1.45;
-    color:var(--text);
-    background:#e8ecf0;
-    -webkit-print-color-adjust:exact;
-    print-color-adjust:exact;
-  }
-
-  /* ---------- Toolbar (not exported / not printed) ---------- */
-  .toolbar{
-    position:sticky; top:0; z-index:50;
-    display:flex; justify-content:center; gap:10px;
-    padding:14px 16px;
-    background:rgba(232,236,240,.92);
-    backdrop-filter:blur(6px);
-    border-bottom:1px solid #d3dbe2;
-  }
-  .btn{
-    font:600 10.5pt/1 "Segoe UI",Arial,sans-serif;
-    padding:11px 20px;
-    border-radius:6px;
-    border:1px solid #c3ced8;
-    background:#fff;
-    color:var(--navy);
-    cursor:pointer;
-    transition:transform .12s ease, box-shadow .12s ease, background .12s ease;
-  }
-  .btn:hover{ transform:translateY(-1px); box-shadow:0 4px 12px rgba(16,42,67,.15); }
-  .btn.primary{ background:var(--navy); border-color:var(--navy); color:#fff; }
-  .btn.primary:hover{ background:var(--navy-dark); }
-  .btn[disabled]{ opacity:.6; cursor:wait; transform:none; box-shadow:none; }
-
-  /* ---------- Page / sheet ---------- */
-  .page{
-    width:210mm;
-    min-height:296mm;
-    margin:26px auto 40px;
-    padding:14mm 15mm 12mm;
-    background:#fff;
-    box-shadow:0 10px 34px rgba(16,42,67,.18);
-  }
-  body.exporting .page{ margin:0; box-shadow:none; }
-
-  /* ---------- Header ---------- */
-  .header{
-    display:flex;
-    justify-content:space-between;
-    align-items:flex-start;
-    gap:18px;
-    padding-bottom:10px;
-    margin-bottom:14px;
-    border-bottom:2.5px solid var(--navy);
-  }
-  .name{
-    margin:0 0 5px;
-    font-size:23pt;
-    line-height:1.05;
-    font-weight:700;
-    letter-spacing:2px;
-    text-transform:uppercase;
-    color:var(--navy);
-  }
-  .role{
-    margin:0;
-    font-size:9pt;
-    font-weight:600;
-    letter-spacing:1.3px;
-    text-transform:uppercase;
-    color:var(--accent);
-  }
-  .contact{
-    list-style:none;
-    margin:2px 0 0;
-    padding:0;
-    text-align:right;
-    font-size:9.5pt;
-    line-height:1.75;
-    color:#41525f;
-    white-space:nowrap;
-  }
-  .contact a{ color:#41525f; text-decoration:none; }
-
-  /* ---------- Sections ---------- */
-  .section{ margin-bottom:12px; }
-  .section:last-child{ margin-bottom:0; }
-
-  .section > h2{
-    margin:0 0 7px;
-    padding-bottom:3px;
-    font-size:10.5pt;
-    font-weight:700;
-    letter-spacing:1.3px;
-    text-transform:uppercase;
-    color:var(--navy);
-    border-bottom:1px solid var(--line);
+  body {
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+    font-size: 10pt;
+    line-height: 1.5;
+    color: var(--text-main);
+    background: #e8ecf0;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
-  .summary{ margin:0; font-size:10pt; text-align:justify; }
-
-  /* ---------- Entries ---------- */
-  .entry{ margin-bottom:9px; break-inside:avoid; }
-  .entry:last-child{ margin-bottom:0; }
-
-  .entry-head{
-    display:flex;
-    justify-content:space-between;
-    align-items:baseline;
-    gap:14px;
+  /* Toolbar */
+  .toolbar {
+    position: sticky; top: 0; z-index: 50;
+    display: flex; justify-content: center; gap: 10px;
+    padding: 14px 16px;
+    background: rgba(232,236,240,.92);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid #d3dbe2;
   }
-  .entry-head h3{
-    margin:0;
-    font-size:11pt;
-    font-weight:700;
-    color:var(--navy);
+  .btn {
+    font: 600 10.5pt/1 "Segoe UI", Arial, sans-serif;
+    padding: 11px 20px;
+    border-radius: 6px;
+    border: 1px solid #c3ced8;
+    background: #fff;
+    color: var(--accent);
+    cursor: pointer;
+    transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
   }
-  .dates{
-    font-size:9pt;
-    font-weight:600;
-    color:var(--muted);
-    white-space:nowrap;
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(16,42,67,.15); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { background: #0d1729; }
+  .btn[disabled] { opacity: .6; cursor: wait; transform: none; box-shadow: none; }
+
+  /* Page Layout */
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 20px auto;
+    background: #fff;
+    box-shadow: 0 10px 34px rgba(16,42,67,.18);
+    display: grid;
+    grid-template-columns: 75mm 1fr;
   }
-  .org{
-    margin:1px 0 0;
-    font-size:10pt;
-    font-weight:600;
-    color:var(--accent);
+  body.exporting .page { margin: 0; box-shadow: none; }
+
+  /* Left Sidebar */
+  .sidebar {
+    background: var(--sidebar-bg);
+    color: var(--sidebar-text);
+    padding: 30px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
   }
 
-  ul.list{ margin:5px 0 0; padding-left:16px; }
-  ul.list li{ margin-bottom:2.5px; font-size:10pt; }
-  ul.list li:last-child{ margin-bottom:0; }
-
-  /* ---------- Two-column block (skills / languages) ---------- */
-  .grid-2{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:6px 22px;
+  .photo-container { text-align: center; }
+  .photo-container img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
   }
-  .block h4{
-    margin:0 0 3px;
-    font-size:9.5pt;
-    font-weight:700;
-    letter-spacing:.8px;
-    text-transform:uppercase;
-    color:var(--accent);
+
+  .sidebar-section h3 {
+    margin: 0 0 10px;
+    font-size: 10.5pt;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #fff;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding-bottom: 4px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
   }
-  .block ul{ margin:0; padding-left:15px; }
-  .block ul li{ font-size:9.5pt; margin-bottom:2px; }
-  .block ul li:last-child{ margin-bottom:0; }
 
-  /* ---------- References ---------- */
-  .refs{ display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-  .ref{
-    padding:8px 11px;
-    border:1px solid var(--line);
-    border-left:3px solid var(--accent);
-    border-radius:3px;
-    background:#f8fafb;
-    break-inside:avoid;
+  .sidebar-section p, .sidebar-section li {
+    font-size: 9pt;
+    margin-bottom: 6px;
+    color: var(--sidebar-text);
   }
-  .ref strong{ display:block; font-size:10pt; color:var(--navy); }
-  .ref span{ display:block; font-size:9.5pt; color:#3d4d5b; }
-  .ref em{ font-style:normal; color:var(--muted); }
 
-  /* ---------- Print ---------- */
-  @page{ size:A4; margin:0; }
+  .sidebar-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .sidebar-section ul li::before {
+    content: "•";
+    color: #fff;
+    margin-right: 6px;
+  }
 
-  @media print{
-    body{ background:#fff; }
-    .no-print{ display:none !important; }
-    .page{
-      width:auto;
-      min-height:0;
-      margin:0;
-      padding:13mm 14mm;
-      box-shadow:none;
-    }
+  .contact-item { margin-bottom: 8px; word-break: break-all; }
+  .contact-item strong { display: block; font-size: 8.5pt; text-transform: uppercase; color: #a0aec0; }
+
+  /* Right Content */
+  .main-content {
+    padding: 40px 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .header h1 {
+    margin: 0 0 4px;
+    font-size: 26pt;
+    font-weight: 800;
+    line-height: 1.1;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-main);
+  }
+
+  .header h2 {
+    margin: 0;
+    font-size: 12pt;
+    font-weight: 600;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+  }
+
+  .section-title {
+    font-size: 11pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--accent);
+    margin: 0 0 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .section-title::before {
+    content: "";
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    background: var(--accent);
+    border-radius: 50%;
+  }
+
+  .summary { font-size: 9.5pt; text-align: justify; color: #444; }
+
+  .entry { margin-bottom: 14px; }
+  .entry:last-child { margin-bottom: 0; }
+
+  .entry-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 2px;
+  }
+
+  .entry-head h4 {
+    margin: 0;
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: var(--text-main);
+  }
+
+  .dates {
+    font-size: 8.5pt;
+    font-weight: 600;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+
+  .org {
+    margin: 0 0 4px;
+    font-size: 9.5pt;
+    font-weight: 600;
+    color: var(--accent);
+  }
+
+  .entry ul {
+    margin: 4px 0 0;
+    padding-left: 16px;
+    font-size: 9.5pt;
+  }
+  .entry ul li { margin-bottom: 3px; }
+
+  .references { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .ref {
+    background: #f8fafc;
+    padding: 10px;
+    border-left: 3px solid var(--accent);
+    border-radius: 2px;
+    font-size: 8.5pt;
+  }
+  .ref strong { display: block; font-size: 9.5pt; color: var(--text-main); margin-bottom: 2px; }
+  .ref span { display: block; color: #555; }
+  .ref em { font-style: normal; color: var(--text-muted); font-size: 8pt; }
+
+  /* Print */
+  @page { size: A4; margin: 0; }
+  @media print {
+    body { background: #fff; }
+    .no-print { display: none !important; }
+    .page { width: 100%; min-height: 100vh; margin: 0; box-shadow: none; }
   }
 </style>
 </head>
@@ -207,209 +232,190 @@
     <button class="btn" onclick="window.print()">🖨 Print</button>
   </div>
 
-  <!-- ================= CV CONTENT ================= -->
   <main class="page" id="cv">
 
-    <!-- Header -->
-    <header class="header">
+    <!-- ================= LEFT SIDEBAR ================= -->
+    <aside class="sidebar">
+      
+      <div class="photo-container">
+        <img src="https://lbbnq8hwr59f9gfg.public.blob.vercel-storage.com/butera.png" alt="Butera UWIHOREYE" crossorigin="anonymous" />
+      </div>
+
+      <div class="sidebar-section">
+        <h3>CONTACT</h3>
+        <div class="contact-item">
+          <strong>Phone</strong>
+          +250 787 877 348
+        </div>
+        <div class="contact-item">
+          <strong>Email</strong>
+          buterauwihoreye19@gmail.com
+        </div>
+        <div class="contact-item">
+          <strong>Location</strong>
+          Kayonza, Eastern Province, Rwanda
+        </div>
+        <div class="contact-item">
+          <strong>Nationality</strong>
+          Rwandan
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>EDUCATION</h3>
+        <div style="margin-bottom: 10px;">
+          <p style="font-weight:700; color:#fff; margin:0;">Bachelor's Degree</p>
+          <p style="margin:0;">Land Administration & Management</p>
+          <p style="margin:0; font-size:8pt; color:#a0aec0;">INES-Ruhengeri | 2021 - 2024</p>
+        </div>
+        <div>
+          <p style="font-weight:700; color:#fff; margin:0;">Advanced Diploma</p>
+          <p style="margin:0;">Construction</p>
+          <p style="margin:0; font-size:8pt; color:#a0aec0;">IPRC Kigali | 2015 - 2017</p>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>SKILLS</h3>
+        <ul>
+          <li>Land Administration Information System (LAIS)</li>
+          <li>GIS Software & Spatial Data Processing</li>
+          <li>Parcel Subdivision, Merge & Boundary Correction</li>
+          <li>Land Records Management & Digitisation</li>
+          <li>Data Entry, Verification & Quality Control</li>
+          <li>Construction Site Supervision</li>
+          <li>Microsoft Office (Word, Excel) & Email</li>
+          <li>Leadership & Team Coordination</li>
+        </ul>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>LANGUAGE</h3>
+        <ul>
+          <li>Kinyarwanda (Mother Tongue)</li>
+          <li>English (Fluent)</li>
+          <li>French (Good)</li>
+        </ul>
+      </div>
+
+    </aside>
+
+    <!-- ================= RIGHT MAIN CONTENT ================= -->
+    <section class="main-content">
+      
+      <header class="header">
+        <h1>BUTERA<br>UWIHOREYE</h1>
+        <h2>Land Administration & Spatial Data Specialist</h2>
+      </header>
+
       <div>
-        <h1 class="name">Butera UWHOREYE</h1>
-        <p class="role">Land Administration &amp; Management · Land Data &amp; Records Specialist</p>
+        <h3 class="section-title">ABOUT ME</h3>
+        <p class="summary">
+          Results-driven Land Administration graduate with proven experience in processing spatial land transactions using the Land Administration Information System (LAIS). Adept at handling parcel subdivision, merge, and boundary correction applications in accordance with NLA standards. Certified in work readiness and leadership, with a strong foundation in data accuracy, confidentiality, and team collaboration. Seeking the Private Spatial Data Processor role at the National Land Authority to contribute to accelerated and high-quality land service delivery.
+        </p>
       </div>
-      <ul class="contact">
-        <li>Musanze, Rwanda</li>
-        <li><a href="tel:+250787877348">+250 787 877 348</a></li>
-        <li><a href="mailto:butera.uwhoreye19@gmail.com">butera.uwhoreye19@gmail.com</a></li>
-        <li>Nationality: Rwandan · Born: 1993</li>
-      </ul>
-    </header>
 
-    <!-- Professional Summary -->
-    <section class="section">
-      <h2>Professional Summary</h2>
-      <p class="summary">
-        Land Administration and Management graduate with hands-on experience in land data processing and
-        land information systems at the National Land Authority (NLA). Skilled in data entry, verification
-        and management of land records, supported by a solid technical foundation in construction and site
-        supervision. Certified in work readiness, leadership and interpersonal communication, and recognised
-        for accuracy, confidentiality and teamwork. Seeking a position in land administration, land data
-        management or community development where strong analytical and organisational skills add immediate value.
-      </p>
-    </section>
+      <div>
+        <h3 class="section-title">EXPERIENCE</h3>
 
-    <!-- Experience -->
-    <section class="section">
-      <h2>Professional Experience</h2>
-
-      <article class="entry">
-        <div class="entry-head">
-          <h3>Intern — Land Data Processing</h3>
-          <span class="dates">Jun 2024 – Aug 2024</span>
-        </div>
-        <p class="org">National Land Authority (NLA) · Musanze, Rwanda</p>
-        <ul class="list">
-          <li>Processed and entered land data into the Land Formation System, ensuring accuracy, completeness and consistency of records.</li>
-          <li>Reviewed and verified land records against supporting documents, identifying and escalating discrepancies for follow-up.</li>
-          <li>Organised and digitised land files, improving record traceability and retrieval speed for the district land office.</li>
-          <li>Worked closely with land officers and colleagues to meet daily data-processing targets and deadlines.</li>
-        </ul>
-      </article>
-
-      <article class="entry">
-        <div class="entry-head">
-          <h3>Chief of Construction Site</h3>
-          <span class="dates">Field Experience</span>
-        </div>
-        <p class="org">Construction Sector · Rwanda</p>
-        <ul class="list">
-          <li>Coordinated daily site activities and supervised workers to ensure work was completed safely, on time and to specification.</li>
-          <li>Set out works and used building instruments, translating technical drawings into accurate site execution.</li>
-          <li>Managed materials, tools and site records, maintaining clear communication between the team and the client.</li>
-        </ul>
-      </article>
-    </section>
-
-    <!-- Education -->
-    <section class="section">
-      <h2>Education &amp; Training</h2>
-
-      <article class="entry">
-        <div class="entry-head">
-          <h3>Bachelor's Degree — Land Administration and Management</h3>
-          <span class="dates">Mar 2021 – Aug 2024</span>
-        </div>
-        <p class="org">Institut d'Enseignement Supérieur de Ruhengeri (INES-Ruhengeri) · Musanze, Rwanda</p>
-      </article>
-
-      <article class="entry">
-        <div class="entry-head">
-          <h3>Certificate of Competence</h3>
-          <span class="dates">Nov 2016 – Dec 2019</span>
-        </div>
-        <p class="org">IPRC Kigali · Rubavu, Rwanda</p>
-      </article>
-    </section>
-
-    <!-- Certifications -->
-    <section class="section">
-      <h2>Certifications &amp; Additional Training</h2>
-
-      <article class="entry">
-        <div class="entry-head">
-          <h3>Certificate of Attendance — Work Readiness Programme</h3>
-          <span class="dates">Apr 2024 – May 2024</span>
-        </div>
-        <p class="org">INES-Ruhengeri in partnership with Feed the Future Rwanda</p>
-        <ul class="list">
-          <li>Modules: Personal Development · Leadership Skills · Interpersonal Communication · Finding and Keeping Work · Be Your Own Boss (Entrepreneurship).</li>
-        </ul>
-      </article>
-
-      <article class="entry">
-        <div class="entry-head">
-          <h3>Certificate of Completion — Masonry Trade (Vocational Training)</h3>
-          <span class="dates">Nov 2015 – May 2016</span>
-        </div>
-        <p class="org">Skills Development Fund (SDF) · Ecole Secondaire de Musamvu (ESM)</p>
-        <ul class="list">
-          <li>Courses: Setting out and building using instruments · Masonry works · Door and window installation.</li>
-        </ul>
-      </article>
-
-      <article class="entry">
-        <div class="entry-head">
-          <h3>Certificate of Completion — TONE Engineering Corporation</h3>
-          <span class="dates">Nov 2016 – Jan 2017</span>
-        </div>
-        <p class="org">JICAS Project</p>
-      </article>
-
-      <article class="entry">
-        <div class="entry-head">
-          <h3>Certificate of Participation — INA Leader Partnership</h3>
-          <span class="dates">EQUIP Programme</span>
-        </div>
-        <p class="org">Leadership and personal development programme</p>
-      </article>
-    </section>
-
-    <!-- Skills & Languages -->
-    <section class="section">
-      <h2>Core Competencies &amp; Languages</h2>
-      <div class="grid-2">
-
-        <div class="block">
-          <h4>Land Administration &amp; Data</h4>
+        <article class="entry">
+          <div class="entry-head">
+            <h4>Professional Intern</h4>
+            <span class="dates">Mar 2025 – Aug 2025</span>
+          </div>
+          <p class="org">Ministry of Public Service and Labour</p>
           <ul>
-            <li>Land records management &amp; land data processing</li>
-            <li>Land Formation System (LFS) operations</li>
-            <li>Data entry, verification &amp; quality control</li>
-            <li>Document digitisation, filing &amp; archiving</li>
-            <li>Confidentiality &amp; data protection</li>
+            <li>Completed a comprehensive internship focusing on public service delivery and administrative operations.</li>
+            <li>Collaborated with departmental teams to support daily tasks and improve workflow efficiency.</li>
           </ul>
-        </div>
+        </article>
 
-        <div class="block">
-          <h4>Professional &amp; Interpersonal</h4>
+        <article class="entry">
+          <div class="entry-head">
+            <h4>Cooperative Intern</h4>
+            <span class="dates">Mar 2025 – Sep 2025</span>
+          </div>
+          <p class="org">Kayonza District</p>
           <ul>
-            <li>Leadership &amp; team coordination</li>
-            <li>Interpersonal &amp; written communication</li>
-            <li>Time management &amp; deadline delivery</li>
-            <li>Work readiness &amp; entrepreneurship</li>
-            <li>Microsoft Office (Word, Excel) &amp; email</li>
+            <li>Supported the district cooperative office with administrative duties, record-keeping, and community engagement.</li>
+            <li>Assisted in organizing cooperative data and facilitating communication between local entities.</li>
           </ul>
-        </div>
+        </article>
 
-        <div class="block">
-          <h4>Technical &amp; Field Skills</h4>
+        <article class="entry">
+          <div class="entry-head">
+            <h4>Land Data Processing Intern</h4>
+            <span class="dates">Jun 2024 – Aug 2024</span>
+          </div>
+          <p class="org">National Land Authority (NLA)</p>
           <ul>
-            <li>Construction site supervision</li>
-            <li>Setting out &amp; use of building instruments</li>
-            <li>Masonry works; door &amp; window installation</li>
+            <li>Processed spatial land transactions using the Land Administration Information System (LAIS), ensuring accuracy and completeness of records.</li>
+            <li>Assisted in the verification of land records against supporting documents, identifying and escalating discrepancies for follow-up.</li>
+            <li>Organised and digitised land files, improving record traceability and retrieval speed for the district land office.</li>
           </ul>
-        </div>
+        </article>
 
-        <div class="block">
-          <h4>Languages</h4>
+        <article class="entry">
+          <div class="entry-head">
+            <h4>Chief of Construction Site</h4>
+            <span class="dates">Field Experience</span>
+          </div>
+          <p class="org">Construction Sector</p>
           <ul>
-            <li><strong>Kinyarwanda</strong> — Mother tongue</li>
-            <li><strong>English</strong> — C1 Proficient (Listening, Reading, Writing, Spoken Production &amp; Interaction)</li>
+            <li>Coordinated daily site activities and supervised workers to ensure work was completed safely, on time and to specification.</li>
+            <li>Set out works and used building instruments, translating technical drawings into accurate site execution.</li>
           </ul>
-        </div>
-
+        </article>
       </div>
-    </section>
 
-    <!-- References -->
-    <section class="section">
-      <h2>References</h2>
-      <div class="refs">
-        <div class="ref">
-          <strong>Dr. MILINDI Rugema Didier</strong>
-          <span><em>Lecturer, INES-Ruhengeri</em></span>
-          <span>Phone: (+250) 784 526 884</span>
-        </div>
-        <div class="ref">
-          <strong>Dr. MANIRAKIZA Richard</strong>
-          <span><em>Head of Department, INES-Ruhengeri</em></span>
-          <span>Email: m.richard@ines.ac.rw</span>
-          <span>Phone: (+250) 782 002 591</span>
+      <div>
+        <h3 class="section-title">CERTIFICATIONS</h3>
+        <div class="grid-2" style="display:grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+          <div class="entry">
+            <div class="entry-head">
+              <h4>Work Readiness Programme</h4>
+            </div>
+            <p class="org">INES-Ruhengeri & Feed the Future | 2024</p>
+          </div>
+          <div class="entry">
+            <div class="entry-head">
+              <h4>Masonry Trade (Vocational)</h4>
+            </div>
+            <p class="org">Skills Development Fund (SDF) | 2016</p>
+          </div>
         </div>
       </div>
-    </section>
 
+      <div>
+        <h3 class="section-title">REFERENCES</h3>
+        <div class="references">
+          <div class="ref">
+            <strong>Dr. MANIRAKIZA Richard</strong>
+            <span><em>Head of Department, INES-Ruhengeri</em></span>
+            <span>Phone: (+250) 782 002 591</span>
+            <span>Email: manirichlandvaluer@gmail.com</span>
+          </div>
+          <div class="ref">
+            <strong>Dr. BIRAARO Mireille</strong>
+            <span><em>Director of International Relations, INES-Ruhengeri</em></span>
+            <span>Phone: (+250) 784 945 70</span>
+            <span>Email: m.biraro@ines.ac.rw</span>
+          </div>
+        </div>
+      </div>
+
+    </section>
   </main>
 
-  <!-- ================= PDF ENGINE ================= -->
+  <!-- PDF Engine -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
   <script>
     function downloadPDF(btn){
       var el = document.getElementById('cv');
       var original = btn ? btn.innerHTML : '';
 
-      // Fallback: if the library didn't load (e.g. offline), use the browser's "Save as PDF"
       if (typeof html2pdf === 'undefined'){
-        alert('The PDF library could not load (you may be offline).\nThe print window will open instead — choose "Save as PDF" as the destination.');
+        alert('The PDF library could not load. The print window will open instead — choose "Save as PDF" as the destination.');
         window.print();
         return;
       }
@@ -419,7 +425,7 @@
 
       var options = {
         margin: 0,
-        filename: 'Butera_UWHOREYE_CV.pdf',
+        filename: 'Butera_UWIHOREYE_CV_NLA.pdf',
         image: { type: 'jpeg', quality: 0.98 },
         html2canvas: {
           scale: 2,
@@ -442,6 +448,5 @@
       });
     }
   </script>
-
 </body>
 </html>
